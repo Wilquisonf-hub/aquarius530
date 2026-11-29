@@ -1,7 +1,119 @@
 {
-  "date": "2026-10-21",
-  "latest": "13-areia-branca-moledo",
+  "date": "2026-11-27",
+  "latest": "21-neoclassico-jardim-lateral",
   "items": [
+    {
+      "id": "21-neoclassico-jardim-lateral",
+      "title": "Neoclássico leve + jardim lateral",
+      "group": "Neoclássico",
+      "date": "2026-11-27",
+      "description": "Trepadeira na parede lateral direita, ciprestes escondendo parte das janelas e limoeiros sicilianos em vasos de terracota. Preserva a linguagem da primeira versão leve.",
+      "image": "assets/facade-studies/21-neoclassico-jardim-lateral.webp",
+      "thumbnail": "assets/facade-studies/21-neoclassico-jardim-lateral-thumb.webp",
+      "width": 1671,
+      "height": 941,
+      "earlyWindows": false,
+      "roofGarden": false,
+      "latest": true
+    },
+    {
+      "id": "20-jardim-r04",
+      "title": "Degraus de pedra e sebe · R04",
+      "group": "Neoclássico",
+      "date": "2026-11-26",
+      "description": "Retoma a fachada da R03 e testa degraus de pedra clara e uma sebe mais alta para resguardar a lateral direita.",
+      "image": "assets/facade-studies/20-jardim-r04.webp",
+      "thumbnail": "assets/facade-studies/20-jardim-r04-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "earlyWindows": false,
+      "roofGarden": false,
+      "latest": false
+    },
+    {
+      "id": "19-jardim-r03",
+      "title": "Porta de madeira e jardim · R03",
+      "group": "Neoclássico",
+      "date": "2026-11-26",
+      "description": "Marfim, ferro preto e porta alta de madeira. O gramado permanece aberto perto da rampa, com canteiro em camadas à direita.",
+      "image": "assets/facade-studies/19-jardim-r03.webp",
+      "thumbnail": "assets/facade-studies/19-jardim-r03-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "earlyWindows": false,
+      "roofGarden": false,
+      "latest": false
+    },
+    {
+      "id": "18-jardim-r02",
+      "title": "Jardim frontal · R02",
+      "group": "Neoclássico",
+      "date": "2026-11-26",
+      "description": "Fachada próxima à foto de referência e canteiro mais baixo. A distribuição do jardim foi revista nas propostas seguintes.",
+      "image": "assets/facade-studies/18-jardim-r02.webp",
+      "thumbnail": "assets/facade-studies/18-jardim-r02-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "earlyWindows": false,
+      "roofGarden": false,
+      "latest": false
+    },
+    {
+      "id": "17-jardim-r01",
+      "title": "Jardim frontal · R01",
+      "group": "Neoclássico",
+      "date": "2026-11-26",
+      "description": "Teste com árvore protagonista à direita e plantio mais solto. A árvore alta desta proposta não seguiu no estudo escolhido.",
+      "image": "assets/facade-studies/17-jardim-r01.webp",
+      "thumbnail": "assets/facade-studies/17-jardim-r01-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "earlyWindows": false,
+      "roofGarden": false,
+      "latest": false
+    },
+    {
+      "id": "16-jardim-geometrico",
+      "title": "Jardim frontal · primeiro estudo",
+      "group": "Neoclássico",
+      "date": "2026-11-26",
+      "description": "Composição geométrica com gramado, sebes baixas e uma árvore de copa arredondada à direita. Estudo inicial, mantido como histórico.",
+      "image": "assets/facade-studies/16-jardim-geometrico.webp",
+      "thumbnail": "assets/facade-studies/16-jardim-geometrico-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "earlyWindows": false,
+      "roofGarden": false,
+      "latest": false
+    },
+    {
+      "id": "15-sacadas-francesas",
+      "title": "Sacadas francesas",
+      "group": "Neoclássico",
+      "date": "2026-10-31",
+      "description": "Aberturas superiores com ferro preto, janela centralizada e entrada mais aberta. A retirada de duas colunas centrais foi apenas um teste visual, sem validação estrutural.",
+      "image": "assets/facade-studies/15-sacadas-francesas.webp",
+      "thumbnail": "assets/facade-studies/15-sacadas-francesas-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "earlyWindows": false,
+      "roofGarden": false,
+      "latest": false
+    },
+    {
+      "id": "14-neoclassico-leve",
+      "title": "Neoclássico leve",
+      "group": "Neoclássico",
+      "date": "2026-10-31",
+      "description": "Marfim, molduras discretas, colunas valorizadas e ferro preto na varanda. Esta é a base escolhida para evoluir o jardim lateral.",
+      "image": "assets/facade-studies/14-neoclassico-leve.webp",
+      "thumbnail": "assets/facade-studies/14-neoclassico-leve-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "earlyWindows": false,
+      "roofGarden": false,
+      "latest": false
+    },
     {
       "id": "01-toscana-oliveira",
       "title": "Toscana com oliveira",
@@ -169,7 +281,8 @@
       "height": 941,
       "earlyWindows": false,
       "roofGarden": false,
-      "latest": true
+      "latest": false
     }
-  ]
+  ],
+  "compareWith": "14-neoclassico-leve"
 }
