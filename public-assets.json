@@ -141,6 +141,10 @@
     "vendor/LICENSE-three.txt",
     "vendor/OrbitControls.js",
     "vendor/three.core.js",
-    "vendor/three.module.js"
+    "vendor/three.module.js",
+    "assets/interiores/cozinha-vista-da-entrada.webp",
+    "assets/interiores/cozinha-coluna-preservada.webp",
+    "assets/interiores/cozinha-frontal-estudo-anterior.webp",
+    "src/interiores.css"
   ]
 }
