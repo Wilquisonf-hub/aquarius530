@@ -4,3 +4,7 @@
 
 /* Keep the entire elevation in view across the portrait and landscape studies. */
 .facade-image-button img{object-fit:contain;background:#d3d5cc}.facade-feature .facade-image-button img{aspect-ratio:auto}.facade-study-note strong{color:#293922}
+
+/* Keep the portrait reference intact; the documentary photograph keeps its original crop. */
+.editorial-f02 .hero-image-frame img.hero-approved-facade{object-fit:contain;object-position:right center;background:#111210}
+@media(max-width:760px){.editorial-f02 .hero-image-frame img.hero-approved-facade{object-position:center}}

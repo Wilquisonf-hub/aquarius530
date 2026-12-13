@@ -45,6 +45,12 @@
     "assets/facade-studies/20-jardim-r04.webp",
     "assets/facade-studies/21-neoclassico-jardim-lateral-thumb.webp",
     "assets/facade-studies/21-neoclassico-jardim-lateral.webp",
+    "assets/facade-studies/22-neoclassico-foto-nova-thumb.webp",
+    "assets/facade-studies/22-neoclassico-foto-nova.webp",
+    "assets/facade-studies/23-neoclassico-sacadas-duplas-thumb.webp",
+    "assets/facade-studies/23-neoclassico-sacadas-duplas.webp",
+    "assets/facade-studies/24-neoclassico-referencia-principal-thumb.webp",
+    "assets/facade-studies/24-neoclassico-referencia-principal.webp",
     "assets/facade-studies/catalog.json",
     "assets/facade-studies/hero-luz-quente-porta-madeira.webp",
     "assets/final/LEIA-ME-CAD.txt",
@@ -80,6 +86,9 @@
     "assets/fonts/OFL-JetBrains-Mono.txt",
     "assets/fonts/ibm-plex-sans-latin.woff2",
     "assets/fonts/jetbrains-mono-latin.woff2",
+    "assets/interiores/cozinha-coluna-preservada.webp",
+    "assets/interiores/cozinha-frontal-estudo-anterior.webp",
+    "assets/interiores/cozinha-vista-da-entrada.webp",
     "assets/management/pergola/pergola-cumaru-folha-ilustrada-cotacao.docx",
     "assets/management/pergola/pergola-cumaru-folha-ilustrada-cotacao.pdf",
     "assets/management/pergola/pergola-cumaru-vistas-ortogonais.png",
@@ -125,6 +134,7 @@
     "src/final-model.js",
     "src/final-page.js",
     "src/final.css",
+    "src/interiores.css",
     "src/management.css",
     "src/management.js",
     "src/presentation-f02.css",
@@ -141,10 +151,6 @@
     "vendor/LICENSE-three.txt",
     "vendor/OrbitControls.js",
     "vendor/three.core.js",
-    "vendor/three.module.js",
-    "assets/interiores/cozinha-vista-da-entrada.webp",
-    "assets/interiores/cozinha-coluna-preservada.webp",
-    "assets/interiores/cozinha-frontal-estudo-anterior.webp",
-    "src/interiores.css"
+    "vendor/three.module.js"
   ]
 }

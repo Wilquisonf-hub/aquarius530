@@ -1,7 +1,49 @@
 {
-  "date": "2026-11-27",
-  "latest": "21-neoclassico-jardim-lateral",
+  "date": "2026-12-13",
+  "latest": "24-neoclassico-referencia-principal",
   "items": [
+    {
+      "id": "24-neoclassico-referencia-principal",
+      "title": "Neoclássico · referência principal",
+      "group": "Neoclássico",
+      "date": "2026-12-13",
+      "description": "Arco clássico em ferro e vidro, degraus com visual de travertino, porta francesa centralizada na varanda superior e kaizucas mais cheias e verde-escuras. Mantém as duas sacadas francesas duplas à direita e a proposta de só duas colunas na entrada.",
+      "image": "assets/facade-studies/24-neoclassico-referencia-principal.webp",
+      "thumbnail": "assets/facade-studies/24-neoclassico-referencia-principal-thumb.webp",
+      "width": 1175,
+      "height": 1337,
+      "earlyWindows": false,
+      "roofGarden": false,
+      "latest": true
+    },
+    {
+      "id": "23-neoclassico-sacadas-duplas",
+      "title": "Sacadas duplas e duas colunas",
+      "group": "Neoclássico",
+      "date": "2026-12-13",
+      "description": "Estudo anterior: sacadas francesas duplas centralizadas no volume direito, duas colunas no pórtico e cornijas superiores com mais relevo.",
+      "image": "assets/facade-studies/23-neoclassico-sacadas-duplas.webp",
+      "thumbnail": "assets/facade-studies/23-neoclassico-sacadas-duplas-thumb.webp",
+      "width": 1175,
+      "height": 1338,
+      "earlyWindows": false,
+      "roofGarden": false,
+      "latest": false
+    },
+    {
+      "id": "22-neoclassico-foto-nova",
+      "title": "Primeiro estudo sobre a foto sem as árvores",
+      "group": "Neoclássico",
+      "date": "2026-12-13",
+      "description": "Estudo anterior: fachada clara sobre a foto mais recente, quatro colunas, guarda-corpo contínuo e jardim com lavanda e limoeiros em vasos.",
+      "image": "assets/facade-studies/22-neoclassico-foto-nova.webp",
+      "thumbnail": "assets/facade-studies/22-neoclassico-foto-nova-thumb.webp",
+      "width": 1175,
+      "height": 1339,
+      "earlyWindows": false,
+      "roofGarden": false,
+      "latest": false
+    },
     {
       "id": "21-neoclassico-jardim-lateral",
       "title": "Neoclássico leve + jardim lateral",
@@ -14,7 +56,7 @@
       "height": 941,
       "earlyWindows": false,
       "roofGarden": false,
-      "latest": true
+      "latest": false
     },
     {
       "id": "20-jardim-r04",
@@ -284,5 +326,5 @@
       "latest": false
     }
   ],
-  "compareWith": "14-neoclassico-leve"
+  "compareWith": "23-neoclassico-sacadas-duplas"
 }
