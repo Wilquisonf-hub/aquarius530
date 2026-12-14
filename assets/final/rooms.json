@@ -579,8 +579,14 @@
         "layer": "TEXTOS",
         "handle": "57"
       },
-      "photos": [],
-      "photoStatus": "Fotografia ainda não disponível para este ambiente.",
+      "photos": [
+        {
+          "path": "assets/setores/cozinha-foto-real.webp",
+          "label": "Cozinha existente · duas janelas duplas",
+          "note": "Bancada e vãos existentes; o acesso de serviço não aparece neste ângulo."
+        }
+      ],
+      "photoStatus": "1 foto real disponível.",
       "note": "Referência CAD para navegação. Limites de enquadramento não certificam área, fechamento ou medidas as-built.",
       "navigable": true
     },
@@ -621,8 +627,14 @@
         "layer": "TEXTOS",
         "handle": "59"
       },
-      "photos": [],
-      "photoStatus": "Fotografia ainda não disponível para este ambiente.",
+      "photos": [
+        {
+          "path": "assets/setores/terreo-foto-real.webp",
+          "label": "Sala de estar · vista a partir do hall",
+          "note": "Escada em primeiro plano e portas para a piscina ao fundo. Não é um detalhe da lareira."
+        }
+      ],
+      "photoStatus": "1 foto real disponível.",
       "note": "Referência CAD para navegação. Limites de enquadramento não certificam área, fechamento ou medidas as-built.",
       "navigable": true
     },
