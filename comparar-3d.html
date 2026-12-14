@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f0e6">
+<meta name="description" content="Compare o exterior atual da Aquarius 530 com o estudo neoclássico em uma mesma vista 3D.">
+<title>Aquarius 530 · Comparar em 3D</title>
+<link rel="stylesheet" href="src/neoclassico.css?v=01">
+<link rel="stylesheet" href="src/comparar-3d.css">
+<script type="module" src="src/comparar-3d.js"></script>
+</head>
+<body class="aq-document">
+<header class="aq-header"><a class="aq-brand" href="index.html#inicio"><span class="aq-mark" aria-hidden="true">AQ</span>Aquarius 530</a><nav aria-label="Navegação principal"><a href="index.html#inicio">Início</a><a href="setores.html">Setores</a><a href="comparar-3d.html" aria-current="page">Comparar em 3D</a><a href="referencias.html">Referências</a></nav></header>
+<main class="aq-wrap">
+<header class="aq-intro"><span class="aq-kicker">Estudo exterior / A–B</span><h1>A mesma casa, em duas versões.</h1><p>Alterne entre a reconstrução documental e o mockup neoclássico sem mudar o ângulo nem o zoom.</p></header>
+<section aria-label="Comparador tridimensional">
+  <div class="ab-toolbar">
+    <div class="ab-toggle" role="group" aria-label="Versão do exterior">
+      <button type="button" aria-pressed="false" data-version="atual"><span>A</span> Atual</button>
+      <button type="button" aria-pressed="false" data-version="proposta"><span>B</span> Mockup</button>
+    </div>
+    <div class="ab-actions" role="group" aria-label="Vistas do exterior">
+      <button type="button" data-view="frente" disabled>Frente</button>
+      <button type="button" data-view="fundos" disabled>Fundos / piscina</button>
+      <button type="button" data-view="topo" disabled>Vista superior</button>
+    </div>
+  </div>
+  <div id="compare-frame">
+    <div id="compare-host" aria-label="Vista orbitável dos modelos do exterior" data-state="idle"></div>
+    <p id="compare-status" role="status" aria-live="polite">Escolha uma versão para carregar o modelo.</p>
+  </div>
+  <p class="ab-help">Arraste para girar. Use a roda do mouse ou a pinça com dois dedos para aproximar. Ao trocar de versão, a vista permanece onde você deixou.</p>
+  <noscript><p>Ative o JavaScript para usar o comparador. As imagens continuam disponíveis no <a href="setores.html">caderno por setor</a>.</p></noscript>
+  <div class="ab-notes">
+    <div><strong>A · Atual documental</strong><p>Reconstrução para conferência visual, sujeita a levantamento em campo.</p></div>
+    <div><strong>B · Mockup neoclássico</strong><p>Estudo visual do exterior, não é desenho executivo. A opção de sacada central nos fundos não aprova a união dos quartos.</p></div>
+  </div>
+  <p class="aq-notice"><strong>Piscina:</strong> o tanque de 8,00 × 2,50 m segue o mesmo posicionamento nas duas versões, alinhado ao desenho do arquiteto. A implantação ainda deve ser conferida em campo.</p>
+  <div class="aq-links"><a href="setores.html#piscina">Estudos da piscina ↗</a><a href="index.html#live-model">Passeio por pavimentos · F04 documental ↗</a></div>
+</section>
+</main><footer class="aq-wrap aq-footer"><p>Aquarius 530 · Caderno de reforma.</p></footer>
+</body></html>
